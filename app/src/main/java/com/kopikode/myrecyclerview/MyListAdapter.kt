@@ -11,13 +11,11 @@ class MyListAdapter(private val dataList: List<String>) :
     RecyclerView.Adapter<MyListAdapter.MyViewHolder>() {
 
     inner class MyViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
-        // Sesuaikan ID dari layout item Anda
         val textView: TextView = itemView.findViewById(R.id.item_text)
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): MyViewHolder {
         val view = LayoutInflater.from(parent.context)
-            // Pastikan Anda menggunakan layout untuk item daftar (bukan grid)
             .inflate(R.layout.item_list_layout, parent, false)
         return MyViewHolder(view)
     }
